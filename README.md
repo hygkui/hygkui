@@ -7,7 +7,6 @@ I am a Full-stack Builder.
 
 **I’m **super-charged by AI tools** And 🥤 Powered by caffeine, sarcasm, and failing build pipelines**
 
-[![Tokscale Stats](https://tokscale.ai/api/embed/hygkui/svg?compact=1)](https://tokscale.ai/u/hygkui)
 
 ## ✉️ Ping me
 
