@@ -1,4 +1,4 @@
-# 👾 Hey, be happy~   你好，我是 AI-已老实
+# 👾 Hey, be happy~   你好，我是 已老实
 
 I am a Full-stack Builder.
 
